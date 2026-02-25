@@ -1,0 +1,12 @@
+.titulo{
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.lucro{
+    color: blue;
+}
+.prejuizo{
+    color:red;
+}
